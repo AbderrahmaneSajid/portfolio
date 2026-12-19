@@ -1,42 +1,14 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.d710163b.css",
-    "main.js": "/portfolio/static/js/main.0fb55edd.js",
-    "static/media/piatoo.png": "/portfolio/static/media/piatoo.fb0bc5fb65be4be1726c.png",
-    "static/media/mooodle.png": "/portfolio/static/media/mooodle.af09ada372106947d62d.png",
-    "static/media/Lab.png": "/portfolio/static/media/Lab.ce4f313aa6fdbbe32177.png",
-    "static/media/site-bg.jpg": "/portfolio/static/media/site-bg.54724d703024833ef9c6.jpg",
-    "static/media/inef.png": "/portfolio/static/media/inef.3124e9891a2dd1412304.png",
-    "static/media/moi.png": "/portfolio/static/media/moi.3d32ab7107eca4f2b60f.png",
-    "static/media/Website Mockup 1.png": "/portfolio/static/media/Website Mockup 1.307a934a1305d33c2b35.png",
-    "static/media/snapchat.png": "/portfolio/static/media/snapchat.2e248fc0cb6a90d827c5.png",
-    "static/media/services.png": "/portfolio/static/media/services.8e66d4fbbd95de45b8db.png",
-    "static/media/logoo.png": "/portfolio/static/media/logoo.3b3507e6b2688f297ea0.png",
-    "static/media/logosaj44.png": "/portfolio/static/media/logosaj44.ba1af4f861a8f1d8e568.png",
-    "static/media/mobile.svg": "/portfolio/static/media/mobile.ee84f0486a99894a4a91e6ffca93321a.svg",
-    "static/media/reactnative.svg": "/portfolio/static/media/reactnative.55360266b3781dae00a5a77c8916f82d.svg",
-    "static/media/download.svg": "/portfolio/static/media/download.bb3008463d3bbca1c1bc9525cb8e0cd7.svg",
-    "static/media/ux.svg": "/portfolio/static/media/ux.5af3a8522733b0e39405011eef3e2b7e.svg",
-    "static/media/mysql.svg": "/portfolio/static/media/mysql.64f88a817c7f8c20c853ea3acbca9310.svg",
-    "static/media/nodejs.svg": "/portfolio/static/media/nodejs.1ae5916353911c5e6b2e2f592c21a2ad.svg",
-    "static/media/firebase.svg": "/portfolio/static/media/firebase.6df2c076e2137dddc72966a9df2fbf87.svg",
-    "static/media/redux.svg": "/portfolio/static/media/redux.546485b8d93d3edf5b362709cc69afc5.svg",
-    "static/media/react.svg": "/portfolio/static/media/react.8b9ca0ebfbcccf0b89169eadb2787d3d.svg",
-    "static/media/expogo.svg": "/portfolio/static/media/expogo.79f6eef761536bddd3829fcdc81e410c.svg",
-    "static/media/git.svg": "/portfolio/static/media/git.8497c3c4218d87dc7fd569a5549d60d0.svg",
-    "static/media/bitbucket.svg": "/portfolio/static/media/bitbucket.ec1a8789c44c44e897e770f5e4c88547.svg",
-    "static/media/tailwind.svg": "/portfolio/static/media/tailwind.7817889fda1887000f0e712239d42b5a.svg",
-    "static/media/javascript.svg": "/portfolio/static/media/javascript.925f265342aa38e43c91d7f5684364fb.svg",
-    "static/media/typescript.svg": "/portfolio/static/media/typescript.20db277c50525216d8699012f5bf552d.svg",
-    "static/media/jira.svg": "/portfolio/static/media/jira.79401e798305efd2db7eaf75a868913b.svg",
-    "static/media/figma.svg": "/portfolio/static/media/figma.753c074260c28fd2c006e8a0bb5bdfe2.svg",
+    "main.css": "/portfolio/static/css/main.e980d220.css",
+    "main.js": "/portfolio/static/js/main.0fa48593.js",
+    "static/media/profile-cutout.png": "/portfolio/static/media/profile-cutout.52d1597bdf18a257ed10.png",
     "index.html": "/portfolio/index.html",
-    "static/media/framermotion.svg": "/portfolio/static/media/framermotion.cd0e8acf350dd639e9e8c999f8539a5e.svg",
-    "main.d710163b.css.map": "/portfolio/static/css/main.d710163b.css.map",
-    "main.0fb55edd.js.map": "/portfolio/static/js/main.0fb55edd.js.map"
+    "main.e980d220.css.map": "/portfolio/static/css/main.e980d220.css.map",
+    "main.0fa48593.js.map": "/portfolio/static/js/main.0fa48593.js.map"
   },
   "entrypoints": [
-    "static/css/main.d710163b.css",
-    "static/js/main.0fb55edd.js"
+    "static/css/main.e980d220.css",
+    "static/js/main.0fa48593.js"
   ]
 }
