@@ -2,9 +2,9 @@ module.exports = {
   content: ['./src/**/*.{js,jsx,ts,tsx}'],
   theme: {
     fontFamily: {
-      primary: 'Orbitron',
-      secondary: 'Rajdhani',
-      tertiary: 'Aldrich',
+      primary: 'Inter',
+      secondary: 'Inter',
+      tertiary: 'Inter',
     },
     container: {
       padding: {
@@ -20,13 +20,8 @@ module.exports = {
     },
     extend: {
       colors: {
-        primary: '#0a0a0a',
-        accent: '#B809C3',
-      },
-      backgroundImage: {
-        site: "url('./assets/site-bg.jpg')",
-        about: "url('./assets/moi.png')",
-        services: "url('./assets/services.png')",
+        primary: '#0b1120',
+        accent: '#60A5FA',
       },
     },
   },

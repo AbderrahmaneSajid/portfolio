@@ -1,77 +1,31 @@
 import React from 'react';
-//import icons
-import { TbBrandVscode} from 'react-icons/tb'
-import {BiClipboard, BiHomeAlt, BiUser} from 'react-icons/bi'
-import {BsClipboardData, BsBriefcase,  BsChatSquareText} from 'react-icons/bs'
-//link
-import { Link } from 'react-scroll'
+import { Link } from 'react-scroll';
+import { useLanguage } from '../LanguageContext';
 
-const Nav = () => {
-  return <nav className='fixed bottom-2 lg:bottom-8 w-full overflow-hidden z-50'>
-    <div className='container mx-auto '>
-      {/* nav inner */}
-      <div className='w-full  bg-black/20 h-20 backdrop-blur-2xl
-      rounded-full max-w-[460px] mx-auto px-5 flex justify-between items-center text-2xl
-      text-white/50 '>
-        <Link 
-        to='home'
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        offset={-200}
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <BiHomeAlt />
+const Nav = ({ className = '' }) => {
+  const { language, t } = useLanguage();
+  const links = Object.entries(t.nav);
+
+  return (
+    <nav
+      aria-label={language === 'fr' ? 'Navigation principale' : 'Main navigation'}
+      className={`grid grid-cols-5 gap-x-1 text-slate-400 xl:flex xl:items-center xl:justify-center xl:gap-x-1 ${className}`}
+    >
+      {links.map(([target, label]) => (
+        <Link
+          key={target}
+          to={target}
+          activeClass='active'
+          smooth={false}
+          spy={true}
+          offset={-90}
+          className='flex min-w-0 cursor-pointer items-center justify-center rounded-lg px-1 py-2 text-center text-[10px] font-medium leading-tight transition-colors hover:bg-slate-800/80 hover:text-slate-100 xl:whitespace-nowrap xl:px-2 xl:text-xs 2xl:px-3 2xl:text-sm'
+        >
+          {label}
         </Link>
-        <Link 
-        to='about' 
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <BiUser />
-        </Link>
-        <Link 
-        to='skills' 
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <TbBrandVscode />
-        </Link>
-        <Link 
-        to='services' 
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <BsClipboardData />
-        </Link>
-        <Link 
-        to='work' 
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <BsBriefcase />
-        </Link>
-        <Link 
-        to='contact' 
-        activeClass='active'
-        smooth={true}
-        spy={true}
-        className='cursor-pointer w-[60px] h-[60px] flex items-center 
-        justify-center'>
-        <BsChatSquareText />
-        </Link>
-      </div>
-    </div>
-  </nav>;
+      ))}
+    </nav>
+  );
 };
 
 export default Nav;

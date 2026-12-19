@@ -1,70 +1,61 @@
 import React from 'react';
-//images
-import Image from '../assets/snapchat.png'
-import Logo from '../assets/logoo.png'
-//link
-import { Link } from 'react-scroll'
-//type animation
-import {TypeAnimation} from 'react-type-animation'
-//motion
-import {motion} from 'framer-motion'
-//variants
-import {fadeIn} from '../variants'
+import { Link } from 'react-scroll';
+import { useLanguage } from '../LanguageContext';
+import Image from '../assets/profile-cutout.png';
 
 const Banner = () => {
-  return <section className=' w-screen h-screen pt-20 lg:pt-0  lg:-mt-20  flex items-center ' id='home'>
-    <div  className='container mx-auto'>
-      
-      <div className='flex flex-col   lg:flex-row lg:items-center lg:gap-x-12'>
-      
-      {/* text */}
-      <div className='flex-1 text-center font-secondary lg:text-left '>
-        <h1 
-        className='text-[45px] font-bold leading-[0.8] lg:text-[70px]'>
-          ABDERRAHMANE <span>SAJID</span>
-        </h1>
-        <div 
-          className='mb-4 text-[28px]
-         lg:text-[42px] font-secondary font-semibold 
-         uppercase leading-[1]'>
-          <span className='mr-4'>I am a </span>
-          <TypeAnimation sequence={[
-            'Software Engineering Student',
-            2000 ,
-            'Full Stack Developer',
-            2000
-            ]}
-            speed={50}
-            className='text-accent'
-            wrapper='span'
-            repeat={Infinity}
-             />
+  const { t } = useLanguage();
+
+  return (
+    <section className='scroll-mt-20 py-12 sm:py-20 lg:py-24' id='home'>
+      <div className='container mx-auto'>
+        <div className='flex flex-col-reverse items-center gap-8 lg:flex-row lg:justify-between lg:gap-12'>
+          <div className='max-w-3xl flex-1 text-center lg:text-left'>
+            <p className='mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-blue-300'>{t.hero.eyebrow}</p>
+            <h1 className='mb-6 font-primary text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl'>
+              {t.hero.name}
+            </h1>
+            <p className='mb-8 max-w-2xl text-lg leading-relaxed text-slate-300 sm:text-xl'>
+              {t.hero.summary}
+            </p>
+            <p className='mb-5 inline-flex rounded-full border border-blue-400/30 bg-blue-400/10 px-3 py-1 text-xs font-medium text-blue-200'>{t.hero.relocation}</p>
+            <div className='mb-10 flex flex-wrap justify-center gap-3 lg:justify-start'>
+              <Link to='contact' smooth={false} offset={-90} className='btn cursor-pointer rounded-lg px-5 py-3 text-sm font-semibold text-white'>
+                {t.hero.contact}
+              </Link>
+              <a
+                href={`${process.env.PUBLIC_URL}/Abderrahmane_Sajid_English.pdf`}
+                target='_blank'
+                rel='noreferrer'
+                className='rounded-lg border border-slate-700 px-5 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-slate-500 hover:bg-slate-800/60'
+              >
+                {t.hero.resumeEnglish}
+              </a>
+              <a
+                href={`${process.env.PUBLIC_URL}/Abderrahmane_Sajid_Francais.pdf`}
+                target='_blank'
+                rel='noreferrer'
+                className='rounded-lg border border-slate-700 px-5 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-slate-500 hover:bg-slate-800/60'
+              >
+                {t.hero.resumeFrench}
+              </a>
+            </div>
+            <div className='grid gap-3 text-left sm:grid-cols-3'>
+              {t.hero.highlights.map(([title, detail]) => (
+                <div className='interactive-card rounded-xl border border-slate-800 bg-slate-900/60 px-4 py-3' key={title}>
+                  <p className='font-primary text-sm font-semibold text-slate-100'>{title}</p>
+                  <p className='mt-1 text-xs leading-5 text-slate-400'>{detail}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className='w-64 shrink-0 sm:w-72 lg:w-[360px]'>
+            <img src={Image} alt='Abderrahmane Sajid' className='h-auto w-full object-contain' />
+          </div>
         </div>
-        <p 
-        className='mb-4 max-w-lg mx-auto lg:mx-0 text-[20px]  leading-[0.8] lg:text-[35px]'>
-        Welcome to my portfolio !
-        </p>
-        <div 
-        className='flex max-w-max gap-x-6 items-center -mb-10
-        mx-auto lg:mx-0'>
-          <Link 
-          to='contact'
-          smooth={true}
-          >
-          <button className='btn btn-lg'>Contact me</button>
-          </Link>
-          <a href='https://drive.google.com/file/d/1yEs1AnxssbFvXhadc55PZzlAjOQhp9XZ/view?usp=drive_link' target="_blank" className='text-gradient btn-link' >View Resume</a>
-        </div>
-        
       </div>
-      {/* image */}
-      <div  
-      className=" h-70 w-80  max-w-max mx-auto mt-10">
-        <img src={Image} alt='' ></img>
-      </div>
-      </div>
-    </div>
-    </section>;
+    </section>
+  );
 };
 
 export default Banner;
